@@ -20,13 +20,35 @@
     footer{background:#1e130d;color:#d9c7b7;padding:28px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:12px}.foot span{color:#a88f7b}
     @media(max-width:800px){.links{display:none}.hero{padding:75px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:310px}.orb{width:230px;height:230px}.services{grid-template-columns:1fr 1fr}.trustrow{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}.about-art{min-height:260px}.cta-row{align-items:flex-start;flex-direction:column}}
     @media(max-width:520px){.wrap{width:min(100% - 30px,1160px)}.nav{height:68px}.brand{font-size:13px}.navbtn{padding:10px 14px}.services{grid-template-columns:1fr}.hero h1{font-size:45px}.trustrow{gap:12px}.trustitem{font-size:11px}.process{grid-template-columns:1fr 1fr}.values{grid-template-columns:1fr}.foot{align-items:flex-start;flex-direction:column}section{padding:70px 0}}
+
+    /* Updated graphite and amber visual identity */
+    :root{--ink:#191c20;--coffee:#252a30;--brown:#343b43;--copper:#f28c28;--sand:#f3dfc8;--cream:#f3f4f5;--white:#ffffff;--muted:#68717b;--line:rgba(37,42,48,.14);--shadow:0 24px 70px rgba(25,28,32,.13)}
+    header{background:rgba(25,28,32,.97)}
+    .mark{background:linear-gradient(145deg,#ffbd70,#ed7d19);color:#191c20}
+    .brand small{color:#ffc27f}.links a:hover{color:#ffad57}.navbtn{background:#f28c28;color:#191c20}
+    .hero{background:radial-gradient(ellipse at 78% 22%,#b65d19 0,transparent 35%),linear-gradient(120deg,#171a1e 0%,#292f36 56%,#454d56 100%)}
+    .eyebrow{color:#ffb66b}.hero h1 span{color:#ffad57}.btn.primary{background:#f28c28;color:#191c20;box-shadow:0 12px 28px #f28c2833}
+    .trustitem b{color:#e97816}.kicker{color:#d96d12}.icon{background:#ffead5;color:#9b4b0b}
+    .about{background:#e8eaec}.about-art{background:linear-gradient(145deg,#20252b,#4a535d)}
+    .value{border-left-color:#f28c28}.cta{background:linear-gradient(120deg,#1b1f24,#424a53)}
+    .contact-actions .btn{background:#252a30;color:#fff}.contact-actions .btn.alt{background:#ffead5;color:#252a30}
+    .gallery-section{background:#fff}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .gallery-card{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:#f7f7f7;box-shadow:0 8px 30px #191c200d;transition:transform .22s,box-shadow .22s}
+    .gallery-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .gallery-card img{display:block;width:100%;height:220px;object-fit:cover;background:#e8eaec}
+    .gallery-caption{padding:19px 20px 21px}
+    .gallery-caption h3{margin:0 0 5px;font-size:17px;color:var(--ink)}
+    .gallery-caption p{margin:0;color:var(--muted);font-size:13px}
+    @media(max-width:800px){.gallery-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.gallery-grid{grid-template-columns:1fr}.gallery-card img{height:210px}}
   </style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Remote Network Solutions home"><span class="mark">RNS</span><span>REMOTE NETWORK<small>SOLUTIONS LTD</small></span></a>
-    <nav class="links" aria-label="Main navigation"><a href="#services">Services</a><a href="#about">About</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></nav>
+    <nav class="links" aria-label="Main navigation"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></nav>
     <a class="navbtn" href="#contact">Let's talk ↗</a>
   </div>
 </header>
@@ -54,6 +76,19 @@
         <article class="service"><div class="icon">⚙</div><h3>IT Consultation</h3><p>Clear, practical guidance to help you choose, plan and use technology with confidence.</p><ul><li>IT needs assessment</li><li>Technology planning</li><li>Hardware and software guidance</li><li>Digital workflow advice</li></ul></article>
         <article class="service"><div class="icon">⌕</div><h3>IT Support</h3><p>Help with everyday technology issues, setup and keeping systems working smoothly.</p><ul><li>Computer setup and troubleshooting</li><li>Software installation support</li><li>Basic system maintenance</li><li>Connectivity support</li></ul></article>
         <article class="service"><div class="icon">◈</div><h3>Network Design</h3><p>Structured planning for homes, offices and growing organisations before implementation.</p><ul><li>Network layouts and diagrams</li><li>IP addressing and subnet planning</li><li>Device and access-point placement</li><li>Scalable network recommendations</li></ul></article>
+      </div>
+    </div>
+  </section>
+  <section id="gallery" class="gallery-section">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Our technical work</div><h2>Inside the world of computers and connectivity.</h2><p>A closer look at the equipment, cabling and hands-on technical work behind reliable IT systems.</p></div>
+      <div class="gallery-grid">
+        <article class="gallery-card"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=85" alt="Organised network and server equipment"><div class="gallery-caption"><h3>Network infrastructure</h3><p>Server equipment, racks and connected systems.</p></div></article>
+        <article class="gallery-card"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85" alt="Close-up of a computer circuit board"><div class="gallery-caption"><h3>Computer components</h3><p>Understanding circuit boards and internal hardware.</p></div></article>
+        <article class="gallery-card"><img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=85" alt="Desktop computer assembly and components"><div class="gallery-caption"><h3>PC assembly</h3><p>Building and upgrading desktop computers.</p></div></article>
+        <article class="gallery-card"><img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1000&q=85" alt="Computer hardware components laid out for maintenance"><div class="gallery-caption"><h3>Hardware maintenance</h3><p>Careful inspection, upgrades and disassembly.</p></div></article>
+        <article class="gallery-card"><img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=1000&q=85" alt="Ethernet and network connection equipment"><div class="gallery-caption"><h3>Network connections</h3><p>Ethernet connections and structured cabling.</p></div></article>
+        <article class="gallery-card"><img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=85" alt="Technician working with electronic equipment"><div class="gallery-caption"><h3>Hands-on IT support</h3><p>Practical troubleshooting and technical work.</p></div></article>
       </div>
     </div>
   </section>
